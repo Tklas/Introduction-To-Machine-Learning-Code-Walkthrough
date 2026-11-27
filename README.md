@@ -1,4 +1,4 @@
-## Intro to Machine Learning – Code Walkthrough
+# Introduction to Machine Learning – Code Walkthrough
 
 # Project Overview
 
