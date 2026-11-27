@@ -122,6 +122,8 @@ Update the dataset file path in the notebook to match its location on your compu
 
 Open the Jupyter Notebook and run the cells sequentially.
 
+Video Presentation Link: https://drive.google.com/file/d/1c4ts0LvJq2jjjYhv1r3yn-k39-srfjMG/view?usp=drive_link
+
 # Project Status
 
 Completed – Introductory Machine Learning Code Walkthrough.
